@@ -1,0 +1,1 @@
+"""StreamMind chat application."""
